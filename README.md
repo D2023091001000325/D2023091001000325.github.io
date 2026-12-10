@@ -152,7 +152,7 @@
 - 🎓 Expected Graduation: 2027.07.15
 - 📍 Location: Nanchang,Jiangxi,China | East China Jiaotong University
 - 📱 Telephone: +86 193 1851 4678
-- 📧 Acknowlegment:Co contributor：website:https://tidalboundary.cn,he is Tan Hao(谭皓) , the member of my SGLang team and participated SGLang in January 2027
+- 📧 Acknowlegment:Co contributor：website:https://tidalboundary.cn , he is Tan Hao(谭皓) , the member of my SGLang team and participated SGLang in January 2027
 ---完整成绩单：详见复试简历（不在公开页展示）
 
 ---
