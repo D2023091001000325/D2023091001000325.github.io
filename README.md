@@ -4,7 +4,6 @@
 > 🔥 WAKEATHON 2027 × IGARSS 2027 Dual-track Portfolio
 
 ---
----
 
 ## 🎓 Examination and status
 
@@ -54,6 +53,7 @@
 > **取舍逻辑**：创意类赛事转化价值低 → 转志愿者；算力、安全类硬核赛事 → 全力以选手身份冲刺。
 
 ---
+
 ## 🗂️ Repository Matrix
 
 | # | Repository | Role | Status | Link |
@@ -65,13 +65,32 @@
 | 🔥 | **hacksgiving-2026-portfolio** | Hacksgiving 爆改经历+拿来主义 | Archived | [→ Enter](https://github.com/D2023091001000325/hacksgiving-2026-portfolio) |
 | 🔄 | **wakeathon-auto-standby** | 参赛者+志愿者自动候补机制 | Active | [→ Enter](https://github.com/D2023091001000325/wakeathon-auto-standby) |
 
-
 > 代码只进工程主仓；门面仓与入口仓仅作导航，不放 `.py` / `Dockerfile`。
 > 考试成绩方考研材料仓库：不放主仓库
 > 方法论同构：**规则在前、模型在后；AI 出判定、人出签名。** 先拆「数据可信度 → 流程可追溯性 → 责任归属」三层边界，再决定自动化到哪一步、人工复核在哪一步。
+
 ---
 
-## personal discipline
+## 🎓The honor Happpened and the ability gained
+
+- **竞赛**：华数杯全国大学生数学建模竞赛 · 国家三等奖（2026）；全国大学生仿真建模挑战赛 2026 参赛；国际大学生数学建模竞赛（2027.1）
+- **软著**：《赣鄱大运河港口调度系统》2025SR0700796
+- **课程**：数据结构 90 · 高等数学 89 · Linux 操作系统 88 · 大数据技术基础 87
+- **技术栈**：Python / C++ / PyTorch / GNN / Transformer / SGLang / llama.cpp / GGUF·INT4 / WSL2 / Linux / Git / PostGIS / GDAL / SUMO / YAML
+- **英文**：可无障碍阅读海外 AI / 安全 / 遥感前沿论文与研报
+  
+---
+
+## 📌Personal Describe
+- **开幕锚点**：主动把生日锚点前移，掌控时间节奏而非被动跟随节点。
+- **不放假窗口**：西方节日不放假，恰好是抢碎片时间练手的社会空闲窗口，而非节日庆祝。
+- **18 天外出**：把 2027 届「18 立鸿志」从仪式重构成「愿意长期异地实践、出差攻坚」的能力，与同龄毕业生同步站在新起点。
+- **任何单点依赖都有风险**：参赛者 + 志愿者并行、工程 + 学术双线、多架构适配，都是同一套冗余设计。
+- **黑客松18天外出海报**：https://github.com/D2023091001000325/D2023091001000325.github.io/blob/main/18-Day%20Academic%20Journey.jpg
+
+---
+
+## 📌personal discipline
 
 1. 所有赛事身份以**报名节点学信网学籍**为准，提前留存学生证 / 学籍截图（TCAMP 6.18 报名时学籍有效至 7.15）。
 2. 1 月多线程严格按 `SGLang ＞ 美赛 ＞ 志愿者 ＞ 雅思` 分配精力。
@@ -79,43 +98,6 @@
 4. 全部材料统一归档，最终汇总为年度报告，避免项目零散、无法系统展示。
 
 ---
-
-## Personal Describe
-
-- **开幕锚点**：主动把生日锚点前移，掌控时间节奏而非被动跟随节点。
-- **不放假窗口**：西方节日不放假，恰好是抢碎片时间练手的社会空闲窗口，而非节日庆祝。
-- **18 天外出**：把 2027 届「18 立鸿志」从仪式重构成「愿意长期异地实践、出差攻坚」的能力，与同龄毕业生同步站在新起点。
-- **任何单点依赖都有风险**：参赛者 + 志愿者并行、工程 + 学术双线、多架构适配，都是同一套冗余设计。
-
----
-
-## Last Happpened
-
-- **竞赛**：华数杯全国大学生数学建模竞赛 · 国家三等奖（2026）；全国大学生仿真建模挑战赛 2026 参赛；国际大学生数学建模竞赛（2027.1）
-- **软著**：《赣鄱大运河港口调度系统》2025SR0700796
-- **课程**：数据结构 90 · 高等数学 89 · Linux 操作系统 88 · 大数据技术基础 87
-- **技术栈**：Python / C++ / PyTorch / GNN / Transformer / SGLang / llama.cpp / GGUF·INT4 / WSL2 / Linux / Git / PostGIS / GDAL / SUMO / YAML
-- **英文**：可无障碍阅读海外 AI / 安全 / 遥感前沿论文与研报
-
-
----
-
-
-## 🗂️ Repository Matrix
-
-| # | Repository | Role | Status | Link |
-|---|-----------|------|--------|------|
-| 📋 | **reverse-adjustment-11408** | 复试作品集总览（门面） | Active | [→ Enter](https://github.com/D2023091001000325/reverse-adjustment-11408) |
-| 🔧 | **minirange-xinjiang-range** | MiniRange 工程主仓（黑客松代码） | Active | [→ Enter](https://github.com/D2023091001000325/minirange-xinjiang-range) |
-| 🚪 | **11408-adjustment-Portfolio-minirange** | MiniRange 专属入口/跳转页 | Active | [→ Enter](https://github.com/D2023091001000325/11408-adjustment-Portfolio-minirange) |
-| 📄 | **igarss2027-rs-groundsec** | IGARSS 2027 摘要+投稿证据 | Submitted | [→ Enter](https://github.com/D2023091001000325/igarss2027-rs-groundsec) |
-| 🔥 | **hacksgiving-2026-portfolio** | Hacksgiving 爆改经历+拿来主义 | Archived | [→ Enter](https://github.com/D2023091001000325/hacksgiving-2026-portfolio) |
-| 🔄 | **wakeathon-auto-standby** | 参赛者+志愿者自动候补机制 | Active | [→ Enter](https://github.com/D2023091001000325/wakeathon-auto-standby) |
-
----
-
-
-
 
 ## 🗂️ Insight Ability
 
@@ -172,6 +154,8 @@
 - 📱 Telephone: +86 193 1851 4678
 - 📧 Acknowlegment:Co contributor：https://tidalboundary.cn，the member of my SGLang team
 ---完整成绩单：详见复试简历（不在公开页展示）
+
+---
 
 ## 🧠 Core Philosophy
 
