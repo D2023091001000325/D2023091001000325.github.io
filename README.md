@@ -1,4 +1,4 @@
-#👋 Hi, I'm 丁凡钧 (Dave Ding)
+## 👋 Hi, I'm 丁凡钧 (Dave Ding)
 > 🎯 **Targeting CAS Computing Institute (6/15/32) · 081200**  
 > 📌 11408 High Score Track · Reverse Adjustment Strategy  
 > 🔥 WAKEATHON 2027 × IGARSS 2027 Dual-track Portfolio
@@ -152,7 +152,7 @@
 - 🎓 Expected Graduation: 2027.07.15
 - 📍 Location: Nanchang,Jiangxi,China | East China Jiaotong University
 - 📱 Telephone: +86 193 1851 4678
-- 📧 Acknowlegment:Co contributor：https://tidalboundary.cn，the member of my SGLang team
+- 📧 Acknowlegment:Co contributor：website:https://tidalboundary.cn,he is Tan Hao(谭皓) , the member of my SGLang team and participated SGLang in January 2027
 ---完整成绩单：详见复试简历（不在公开页展示）
 
 ---
@@ -170,4 +170,6 @@
 > **"I'm not here to be judged. I'm here to demonstrate my project management capability."**
 
 ---
+
+
 
