@@ -170,6 +170,3 @@
 > **"I'm not here to be judged. I'm here to demonstrate my project management capability."**
 
 ---
-
-
-
