@@ -1,5 +1,5 @@
 ## 👋 Hi, I'm 丁凡钧 (Dave Ding)
-> 🎯 **Targeting CAS Computing Institute (6/15/32) · 081200**  
+> 🎯 **Targeting CAS Computing Institute (6/15/32/83000-023) · 081200**  
 > 📌 11408 High Score Track · Reverse Adjustment Strategy  
 > 🔥 WAKEATHON 2027 × IGARSS 2027 Dual-track Portfolio
 
@@ -150,7 +150,7 @@
 
 ## 🏷️ Tags
 
-`11408` · `数一+英一+408` · `反向调剂` · `中科院计算所` · `6所/15所/32所` · `信创安全` · `工控靶场` · `遥感地面站` · `WAKEATHON-2027` · `IGARSS-2027` · `Docker多架构` · `飞桨PaddlePaddle` · `LLM评测` · `SBOM离线扫描`
+`11408` · `数一+英一+408` · `反向调剂` · `中科院计算所` · · `83000-023中国电科智能院`·`6所/15所/32所` · `信创安全` · `遥感地面站` · `WAKEATHON-2027` · `IGARSS-2027` · `Docker多架构` · `飞桨PaddlePaddle` · `LLM评测` · `SBOM离线扫描`· `83000-023中国电科智能院`
 
 ---
 
