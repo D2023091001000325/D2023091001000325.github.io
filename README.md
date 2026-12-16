@@ -76,7 +76,7 @@
 | 📄 | **igarss2027-rs-groundsec** | IGARSS 2027 摘要+投稿证据 | Submitted | [→ Enter](https://github.com/D2023091001000325/igarss2027-rs-groundsec) |
 | 🔥 | **hacksgiving-2026-portfolio** | Hacksgiving 爆改经历+拿来主义 | Archived | [→ Enter](https://github.com/D2023091001000325/hacksgiving-2026-portfolio) |
 | 🔄 | **wakeathon-auto-standby** | 参赛者+志愿者自动候补机制 | Active | [→ Enter](https://github.com/D2023091001000325/wakeathon-auto-standby) |
-| 🔥 | llm-context-probe | 大模型双轨量具·实体/记录仓 | Active | [→ Enter](https://github.com/D2023091001000325/llm-context-probe) |
+| 🔥 | **llm-context-probe** | 大模型双轨量具·实体/记录仓 | Active | [→ Enter](https://github.com/D2023091001000325/llm-context-probe) |
 
 
 
